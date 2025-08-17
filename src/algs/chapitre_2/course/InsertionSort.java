@@ -1,3 +1,5 @@
+package courses;
+
 public class InsertionSort {
 
     public static void sort(Comparable[] a){

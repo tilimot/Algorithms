@@ -1,3 +1,5 @@
+package courses;
+
 public class SelectionSort {
     public void sort(Comparable[] a){
         int length = a.length;
