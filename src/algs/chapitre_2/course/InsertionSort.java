@@ -1,5 +1,4 @@
-package courses;
-
+package algs.chapitre_2.course;
 public class InsertionSort {
 
     public static void sort(Comparable[] a){

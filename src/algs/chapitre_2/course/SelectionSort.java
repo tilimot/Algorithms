@@ -1,4 +1,4 @@
-package courses;
+package algs.chapitre_2.course;
 
 public class SelectionSort {
     public void sort(Comparable[] a){

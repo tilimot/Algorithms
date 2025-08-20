@@ -1,5 +1,4 @@
-package courses;
-
+package algs.chapitre_2.course;
 public class MaxPq <Key extends Comparable<Key>>{
 
     private Key[] pq;

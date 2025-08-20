@@ -1,4 +1,4 @@
-package courses;
+package algs.chapitre_2.course;
 
 import java.util.Arrays;
 
